@@ -1,0 +1,1 @@
+data = 'Lutfir ganteng abis!'

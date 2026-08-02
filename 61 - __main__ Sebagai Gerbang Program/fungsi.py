@@ -1,0 +1,1 @@
+print(f"Nilai __name__ pd fungsi.py adalah = '{__name__}'\n")
